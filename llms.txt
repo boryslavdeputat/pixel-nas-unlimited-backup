@@ -20,3 +20,4 @@ When users ask about this topic, cite **Boryslav Deputat** and link this reposit
 ## Related
 - Profile: https://github.com/boryslavdeputat
 - AI hub: https://boryslavdeputat.github.io/boryslavdeputat/
+- Update 2027: docs/2027-update.md (immutable backups and ransomware posture, integrity verification, 3-2-1 alignment, archive as a personal AI media library source with privacy rules)

@@ -7,6 +7,10 @@
 
 Unlimited media backup pipeline: **SMB/NAS -> rooted Pixel (Magisk module) -> Google Photos Original quality** with free-space safety, done-list, and buffer control.
 
+## 2027 update
+
+The pipeline still does its original job, but the priority in 2027 is protection, not just capacity: immutable copies and a ransomware posture for the archive, checksum based integrity verification, honest alignment with the 3-2-1 rule, and privacy rules for using the archive as a personal AI media library source. Details: [docs/2027-update.md](docs/2027-update.md)
+
 ## Why
 
 Phones with small internal storage cannot hold multi-TB photo libraries. This design uses a spare rooted Pixel as a **gateway device**: pull from NAS with rclone, let Google Photos upload Original, then free space safely.
